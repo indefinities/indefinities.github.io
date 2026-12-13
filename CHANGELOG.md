@@ -12,6 +12,7 @@ TODO:
 
 - Rephrase simple project descripions to follow CARL method
 - Continue adding content from previous portfolio within the projects folder
+- Add memoization hooks to reduce number of re-renders
 
 ## v4.0.0
 

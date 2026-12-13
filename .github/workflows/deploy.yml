@@ -25,11 +25,14 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v4
           
-      - name: Install pnpm
+      - name: Install pnpm using npm
         run: npm install --global pnpm
+
+      - name: "Update pnpm"
+        run: pnpm self-update
         
       - name: "Install pnpm"
-        run: pnpm install
+        run: pnpm i
         
       - name: Cache .pnpm-store
         uses: actions/cache@v4
